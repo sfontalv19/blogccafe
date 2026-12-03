@@ -6,6 +6,7 @@
     --gris: #1e1e1e1e;
     --blanco: #ffffff;
     --negro: #000000;
+    --footer: #b38729;
     }
 
 html{
@@ -228,7 +229,7 @@ body{
         
         
          .footer {
-        background-color: var(--negro);
+        background-color: var(--footer);
             padding-bottom:  3rem;
             padding-right: 4rem;
             margin-top: auto;            
